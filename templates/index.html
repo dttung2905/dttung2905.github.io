@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+
+{% block content %}
+{% set contributions = load_data(path="data/contributions.json") %}
+
+<section class="hero wrap">
+  <img class="avatar" src="/images/avatar.png" alt="Portrait of {{ config.extra.author }}" width="148" height="148" />
+  <div class="hero-copy">
+    <p class="eyebrow">{{ config.extra.location }}</p>
+    <h1>{{ config.extra.author }}</h1>
+    <p class="role">{{ config.extra.role }}</p>
+    <p class="bio">{{ config.extra.bio }}</p>
+    <ul class="social">
+      {% for link in config.extra.social %}
+      <li>
+        <a href="{{ link.url }}" rel="noopener noreferrer">
+          {{ ui::icon(name=link.name | lower) }}
+          {{ link.name }}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="talks" class="section wrap">
+  <div class="section-head">
+    {{ ui::icon(name="talks") }}
+    <div>
+      <p class="eyebrow">Speaking</p>
+      <h2>Talks</h2>
+    </div>
+  </div>
+  <div class="card-list">
+    {% for talk in config.extra.talks | sort(attribute="sort_date") | reverse %}
+    <article class="card">
+      <div class="card-icon">{{ ui::icon(name="talks") }}</div>
+      <div>
+        <p class="meta">{{ talk.date }} · {{ talk.location }}</p>
+        <h3><a href="{{ talk.url }}" rel="noopener noreferrer">{{ talk.title }}</a></h3>
+        <p class="card-kicker">{{ talk.event }} · {{ talk.affiliation }}</p>
+        <p>{{ talk.summary }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="writing" class="section wrap">
+  <div class="section-head">
+    {{ ui::icon(name="writing") }}
+    <div>
+      <p class="eyebrow">Writing</p>
+      <h2>Blog posts</h2>
+    </div>
+  </div>
+  <div class="card-list two-col">
+    {% for post in config.extra.posts | sort(attribute="sort_date") | reverse %}
+    <article class="card">
+      <div class="card-icon">{{ ui::icon(name="writing") }}</div>
+      <div>
+        <p class="meta">{{ post.date }} · {{ post.venue }}</p>
+        <h3><a href="{{ post.url }}" rel="noopener noreferrer">{{ post.title }}</a></h3>
+        <p>{{ post.summary }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="opensource" class="section wrap">
+  <div class="section-head">
+    {{ ui::icon(name="opensource") }}
+    <div>
+      <p class="eyebrow">Open source</p>
+      <h2>Contributions by area</h2>
+      <p class="section-lead">Grouped from GitHub pull requests by <a href="https://github.com/dttung2905">dttung2905</a>. Last updated {{ contributions.updated }}.</p>
+    </div>
+  </div>
+
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        {{ ui::icon(name="opensource") }}
+        <div>
+          <h3>Curated resources</h3>
+          <p>Learning lists I maintain for Kafka and Flink in production.</p>
+        </div>
+      </div>
+    </div>
+    <div class="repo-grid">
+      {% for project in contributions.projects %}
+      <article class="repo-card">
+        <div class="repo-card-head">
+          <a href="{{ project.url }}" rel="noopener noreferrer">{{ project.repo }}</a>
+          <span>{{ project.stars }} stars</span>
+        </div>
+        <p class="repo-summary">{{ project.summary }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% for group in contributions.groups %}
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        {{ ui::icon(name=group.icon) }}
+        <div>
+          <h3>{{ group.name }}</h3>
+          <p>{{ group.summary }}</p>
+        </div>
+      </div>
+      <p class="oss-counts">{{ group.merged }} merged · {{ group.open }} open</p>
+    </div>
+
+    <div class="repo-grid">
+      {% for repo in group.repos %}
+      <article class="repo-card">
+        <div class="repo-card-head">
+          <a href="{{ repo.url }}" rel="noopener noreferrer">{{ repo.name }}</a>
+          <span>{{ repo.merged }} merged{% if repo.open > 0 %} · {{ repo.open }} open{% endif %}</span>
+        </div>
+        {% if repo.open > 0 %}
+        <ul class="pr-list">
+          {% for pr in repo.prs %}
+            {% if pr.state == "open" %}
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="{{ pr.url }}" rel="noopener noreferrer">{{ pr.title }}</a>
+            </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+        {% endif %}
+        <a class="repo-more" href="{{ repo.prs_url }}" rel="noopener noreferrer">View pull requests</a>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</section>
+{% endblock content %}
