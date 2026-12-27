@@ -229,7 +229,35 @@ svg {
 
 .card h3 a, .repo-card a { text-decoration: none; }
 
+.card-body {
+  flex: 1;
+  min-width: 0;
+}
+
 .card-kicker, .meta { font-size: 0.95rem; }
+
+.talk-links {
+  margin: 0.7rem 0 0;
+  font-weight: 700;
+}
+
+.talk-video {
+  position: relative;
+  width: min(100%, 600px);
+  margin-top: 0.85rem;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  background: #111;
+}
+
+.talk-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
 
 .oss-group {
   padding: 1.15rem;

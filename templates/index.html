@@ -36,11 +36,24 @@
     {% for talk in config.extra.talks | sort(attribute="sort_date") | reverse %}
     <article class="card">
       <div class="card-icon">{{ ui::icon(name="talks") }}</div>
-      <div>
+      <div class="card-body">
         <p class="meta">{{ talk.date }} · {{ talk.location }}</p>
         <h3><a href="{{ talk.url }}" rel="noopener noreferrer">{{ talk.title }}</a></h3>
         <p class="card-kicker">{{ talk.event }} · {{ talk.affiliation }}</p>
         <p>{{ talk.summary }}</p>
+        {% if talk.video_id %}
+        <p class="talk-links"><a href="{{ talk.video }}" rel="noopener noreferrer">Watch on YouTube</a></p>
+        <div class="talk-video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/{{ talk.video_id }}"
+            title="{{ talk.title }}"
+            loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        {% endif %}
       </div>
     </article>
     {% endfor %}
