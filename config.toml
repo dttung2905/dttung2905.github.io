@@ -41,6 +41,8 @@ sort_date = "2025-10-22"
 location = "London, United Kingdom"
 affiliation = "KEDA reviewer / iceberg-go contributor"
 url = "https://luma.com/ahjyw6it"
+video = "https://www.youtube.com/watch?v=ZDsWr7BvXXk"
+video_id = "ZDsWr7BvXXk"
 summary = "Table maintenance in iceberg-go, including compaction, snapshot expiration, and time travel, plus the work of adopting the Iceberg v3 specification."
 
 [[extra.talks]]
