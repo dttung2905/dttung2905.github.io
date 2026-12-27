@@ -1,0 +1,1700 @@
+{
+  "updated": "2026-12-27",
+  "username": "dttung2905",
+  "totals": {
+    "merged": 185,
+    "open": 9,
+    "repos": 29
+  },
+  "projects": [
+    {
+      "name": "kafka-in-production",
+      "repo": "dttung2905/kafka-in-production",
+      "url": "https://github.com/dttung2905/kafka-in-production",
+      "stars": 991,
+      "summary": "Tech blogs and talks by companies that run Apache Kafka in production."
+    },
+    {
+      "name": "flink-at-scale",
+      "repo": "dttung2905/flink-at-scale",
+      "url": "https://github.com/dttung2905/flink-at-scale",
+      "stars": 203,
+      "summary": "Tech blogs and talks by companies that run Apache Flink in production."
+    }
+  ],
+  "groups": [
+    {
+      "name": "AI scheduling and GPUs",
+      "icon": "gpu",
+      "summary": "KAI Scheduler, GPU isolation, and NVIDIA Kubernetes operators.",
+      "merged": 40,
+      "open": 5,
+      "repos": [
+        {
+          "name": "kai-scheduler/KAI-Scheduler",
+          "url": "https://github.com/kai-scheduler/KAI-Scheduler",
+          "prs_url": "https://github.com/kai-scheduler/KAI-Scheduler/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 31,
+          "open": 5,
+          "prs": [
+            {
+              "title": "Fix(operator): Scheduler shards with empty or duplicate `partitionLabelValue` no longer share a leader-election Lease",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3155",
+              "number": 3155,
+              "state": "open",
+              "date": "2026-12-25"
+            },
+            {
+              "title": "Fix(operator): Allow queue-controller and podgroup-controller webhook to have custom TargetPort setting",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3119",
+              "number": 3119,
+              "state": "open",
+              "date": "2026-12-23"
+            },
+            {
+              "title": "fix(operator): Fix custom webhook names get 403 on update/delete",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2961",
+              "number": 2961,
+              "state": "open",
+              "date": "2026-12-11"
+            },
+            {
+              "title": "Fix(operator): failed reconcile still sets Ready=True and \"Reconciliation completed successfully\"",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2857",
+              "number": 2857,
+              "state": "open",
+              "date": "2026-12-01"
+            },
+            {
+              "title": "fix(scheduler): don't preempt victims on nodes the preemptor never uses",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2438",
+              "number": 2438,
+              "state": "open",
+              "date": "2026-10-16"
+            },
+            {
+              "title": "fix(operator): operator panics when Config spec.prometheus.storageSize is not a valid Kubernetes quantity",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3094",
+              "number": 3094,
+              "state": "merged",
+              "date": "2026-12-20"
+            },
+            {
+              "title": "fix(scheduler): Fix scheduler using service port not container targetPort",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2759",
+              "number": 2759,
+              "state": "merged",
+              "date": "2026-11-23"
+            },
+            {
+              "title": "fix(chart): reject dead `admission.cdi` and document `binder.cdiEnabled`",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2502",
+              "number": 2502,
+              "state": "merged",
+              "date": "2026-10-24"
+            },
+            {
+              "title": "fix(chart): Make kai-config-deployer hook job respect `global.podSecurityContext`",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2501",
+              "number": 2501,
+              "state": "merged",
+              "date": "2026-10-24"
+            },
+            {
+              "title": "feat(chart): Support configuring `queueLabelSelector` for admission",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2121",
+              "number": 2121,
+              "state": "merged",
+              "date": "2026-09-06"
+            },
+            {
+              "title": "fix(chart): Honor postCleanup.serviceAccountName on the post-delete ServiceAccount",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2079",
+              "number": 2079,
+              "state": "merged",
+              "date": "2026-08-16"
+            },
+            {
+              "title": "fix(chart): Render global.daemonsetsTolerations into kai-config",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2076",
+              "number": 2076,
+              "state": "merged",
+              "date": "2026-08-15"
+            },
+            {
+              "title": "Fix(clusterRole): - Remove ConfigMap access entirely from `kai-admission`, `queuecontroller`, `kai-podgroup-controller`, and `kai-node-scale-adjuster`",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2061",
+              "number": 2061,
+              "state": "merged",
+              "date": "2026-08-11"
+            },
+            {
+              "title": "feat(queuecontroller): Add pdb for queuecontroller",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2037",
+              "number": 2037,
+              "state": "merged",
+              "date": "2026-08-09"
+            },
+            {
+              "title": "feat(e2e): Under testing kai hack deployments, Add hami testing option, installing kai-resource-isolator",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2033",
+              "number": 2033,
+              "state": "merged",
+              "date": "2026-08-08"
+            },
+            {
+              "title": "feat(binder): Add binder PDB",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2003",
+              "number": 2003,
+              "state": "merged",
+              "date": "2026-08-02"
+            },
+            {
+              "title": "feat(podgrouper): Add PDB for podgrouper",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1955",
+              "number": 1955,
+              "state": "merged",
+              "date": "2026-07-22"
+            },
+            {
+              "title": "Fix: admission and scheduler PDB reconciliation loop",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1937",
+              "number": 1937,
+              "state": "merged",
+              "date": "2026-07-18"
+            },
+            {
+              "title": "fix(scheduler): guard reclaim eviction messages for root queues",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1866",
+              "number": 1866,
+              "state": "merged",
+              "date": "2026-07-08"
+            },
+            {
+              "title": "fix(chart): Remove unused queuecontroller.certSecretName and admission.certSecretName in values.yaml",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1791",
+              "number": 1791,
+              "state": "merged",
+              "date": "2026-06-29"
+            },
+            {
+              "title": "fix(chart): Add guards for scalingpod namespace and resourcereservation sa",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1733",
+              "number": 1733,
+              "state": "merged",
+              "date": "2026-06-21"
+            },
+            {
+              "title": "fix(chart): gate prometheus RBAC on enabled and use release namespace",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1684",
+              "number": 1684,
+              "state": "merged",
+              "date": "2026-06-10"
+            },
+            {
+              "title": "feat(chart): Fix wiring of `.Values.podgrouper.queueLabelKey` into `kai-config.yaml`",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1655",
+              "number": 1655,
+              "state": "merged",
+              "date": "2026-06-01"
+            },
+            {
+              "title": "Add PDB for kai scheduler",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1624",
+              "number": 1624,
+              "state": "merged",
+              "date": "2026-05-24"
+            },
+            {
+              "title": "Fix hardcoded namespace in post delete cleanup hook",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1619",
+              "number": 1619,
+              "state": "merged",
+              "date": "2026-05-24"
+            },
+            {
+              "title": "Remove redundant ShouldCreatePodDisruptionBudget func",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1613",
+              "number": 1613,
+              "state": "merged",
+              "date": "2026-05-21"
+            },
+            {
+              "title": "Add permissions to create watch and update events for operator",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1572",
+              "number": 1572,
+              "state": "merged",
+              "date": "2026-05-08"
+            },
+            {
+              "title": "feat(admission): Add PDB for kai admission",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1490",
+              "number": 1490,
+              "state": "merged",
+              "date": "2026-04-27"
+            },
+            {
+              "title": "feat(chart): expose scheduler log level and custom args via Helm values ",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1452",
+              "number": 1452,
+              "state": "merged",
+              "date": "2026-04-20"
+            },
+            {
+              "title": "feat(chart): expose kai-operator log level via Helm values",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/1446",
+              "number": 1446,
+              "state": "merged",
+              "date": "2026-04-19"
+            },
+            {
+              "title": "fix(chart): Add resourceReservation image repo, tag, policy to Kai-config",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/895",
+              "number": 895,
+              "state": "merged",
+              "date": "2026-01-19"
+            },
+            {
+              "title": "fix(chart): Add ` .Values.global.resourceReservation` block to kai-config.yaml",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/891",
+              "number": 891,
+              "state": "merged",
+              "date": "2026-01-17"
+            },
+            {
+              "title": "fix(chart): Fix missing podgrouper configuration in helm template",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/860",
+              "number": 860,
+              "state": "merged",
+              "date": "2026-01-10"
+            },
+            {
+              "title": "fix(chart): Add missing permission for kai-scheduler operator",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/753",
+              "number": 753,
+              "state": "merged",
+              "date": "2025-12-16"
+            },
+            {
+              "title": "feat(ci): Make kai images distroless",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/745",
+              "number": 745,
+              "state": "merged",
+              "date": "2025-12-11"
+            },
+            {
+              "title": "Make post-delete-cleanup resources configurable",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/737",
+              "number": 737,
+              "state": "merged",
+              "date": "2025-12-09"
+            }
+          ]
+        },
+        {
+          "name": "Project-HAMi/KAI-resource-isolator",
+          "url": "https://github.com/Project-HAMi/KAI-resource-isolator",
+          "prs_url": "https://github.com/Project-HAMi/KAI-resource-isolator/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 6,
+          "open": 0,
+          "prs": [
+            {
+              "title": "feat(webhook): drop the ld.so.preload mount now that KAI-Scheduler sets LD_PRELOAD",
+              "url": "https://github.com/Project-HAMi/KAI-resource-isolator/pull/110",
+              "number": 110,
+              "state": "merged",
+              "date": "2026-12-21"
+            },
+            {
+              "title": "feat(chart): Add commonLabels support to helm chart",
+              "url": "https://github.com/Project-HAMi/KAI-resource-isolator/pull/46",
+              "number": 46,
+              "state": "merged",
+              "date": "2026-12-04"
+            },
+            {
+              "title": "fix(chart): Limit ClusterRole to not have access to secret",
+              "url": "https://github.com/Project-HAMi/KAI-resource-isolator/pull/19",
+              "number": 19,
+              "state": "merged",
+              "date": "2026-07-31"
+            },
+            {
+              "title": "fix(chart): Change to namespace Issuer instead of ClusterIssuer",
+              "url": "https://github.com/Project-HAMi/KAI-resource-isolator/pull/17",
+              "number": 17,
+              "state": "merged",
+              "date": "2026-07-31"
+            },
+            {
+              "title": "feat: Add kai vgpu monitor",
+              "url": "https://github.com/Project-HAMi/KAI-resource-isolator/pull/11",
+              "number": 11,
+              "state": "merged",
+              "date": "2026-07-29"
+            },
+            {
+              "title": "Add env var and hostpath for container level metrics",
+              "url": "https://github.com/Project-HAMi/KAI-resource-isolator/pull/7",
+              "number": 7,
+              "state": "merged",
+              "date": "2026-07-14"
+            }
+          ]
+        },
+        {
+          "name": "NVIDIA/gpu-operator",
+          "url": "https://github.com/NVIDIA/gpu-operator",
+          "prs_url": "https://github.com/NVIDIA/gpu-operator/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Remove deprecated initContainer in helm template",
+              "url": "https://github.com/NVIDIA/gpu-operator/pull/2519",
+              "number": 2519,
+              "state": "merged",
+              "date": "2026-06-06"
+            }
+          ]
+        },
+        {
+          "name": "datreeio/CRDs-catalog",
+          "url": "https://github.com/datreeio/CRDs-catalog",
+          "prs_url": "https://github.com/datreeio/CRDs-catalog/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 2,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Update nvidia.com/clusterpolicy_v1.json to be compatible with gpu-operator v26.3.0",
+              "url": "https://github.com/datreeio/CRDs-catalog/pull/840",
+              "number": 840,
+              "state": "merged",
+              "date": "2026-04-07"
+            },
+            {
+              "title": " Update nvidia.com/clusterpolicy_v1.json",
+              "url": "https://github.com/datreeio/CRDs-catalog/pull/742",
+              "number": 742,
+              "state": "merged",
+              "date": "2025-12-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kubernetes autoscaling",
+      "icon": "k8s",
+      "summary": "KEDA scalers, docs, Helm charts, and related Kubernetes metrics APIs.",
+      "merged": 62,
+      "open": 1,
+      "repos": [
+        {
+          "name": "kedacore/keda",
+          "url": "https://github.com/kedacore/keda",
+          "prs_url": "https://github.com/kedacore/keda/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 44,
+          "open": 1,
+          "prs": [
+            {
+              "title": "General: Fix fallback when scalingModifiers target is fractional",
+              "url": "https://github.com/kedacore/keda/pull/8426",
+              "number": 8426,
+              "state": "open",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "Azure Pipelines Scaler: auto-use accurate strategy with default scaling",
+              "url": "https://github.com/kedacore/keda/pull/7905",
+              "number": 7905,
+              "state": "merged",
+              "date": "2026-07-05"
+            },
+            {
+              "title": "General: Guard against negative metric returned in scaler.go",
+              "url": "https://github.com/kedacore/keda/pull/7889",
+              "number": 7889,
+              "state": "merged",
+              "date": "2026-06-30"
+            },
+            {
+              "title": "fix(metrics-api-scaler): Fix division by 0 for expectedNbMetric",
+              "url": "https://github.com/kedacore/keda/pull/7743",
+              "number": 7743,
+              "state": "merged",
+              "date": "2026-05-17"
+            },
+            {
+              "title": "fix(azure-event-hub): Fix division by 0 for threshold value in azure eventhub scaler",
+              "url": "https://github.com/kedacore/keda/pull/7733",
+              "number": 7733,
+              "state": "merged",
+              "date": "2026-05-12"
+            },
+            {
+              "title": "Fix Temporal Scaler TLS RootCAs initialization for API Key authentication",
+              "url": "https://github.com/kedacore/keda/pull/7367",
+              "number": 7367,
+              "state": "merged",
+              "date": "2026-01-04"
+            },
+            {
+              "title": "Fix: better check for missing partition information when calculating lag",
+              "url": "https://github.com/kedacore/keda/pull/7324",
+              "number": 7324,
+              "state": "merged",
+              "date": "2025-12-16"
+            },
+            {
+              "title": "Refactor openstack swift scaler",
+              "url": "https://github.com/kedacore/keda/pull/7232",
+              "number": 7232,
+              "state": "merged",
+              "date": "2025-11-03"
+            },
+            {
+              "title": "Refactor graphite scaler",
+              "url": "https://github.com/kedacore/keda/pull/7185",
+              "number": 7185,
+              "state": "merged",
+              "date": "2025-10-16"
+            },
+            {
+              "title": "Docs: Fix local dev guide",
+              "url": "https://github.com/kedacore/keda/pull/7027",
+              "number": 7027,
+              "state": "merged",
+              "date": "2025-08-28"
+            },
+            {
+              "title": "Refactor openstack metric scaler",
+              "url": "https://github.com/kedacore/keda/pull/6971",
+              "number": 6971,
+              "state": "merged",
+              "date": "2025-08-08"
+            },
+            {
+              "title": "Refactor GCP storage scaler",
+              "url": "https://github.com/kedacore/keda/pull/6868",
+              "number": 6868,
+              "state": "merged",
+              "date": "2025-06-30"
+            },
+            {
+              "title": "Fix Vault PKI param using camel case param when making API call to Vault PKI endpoint",
+              "url": "https://github.com/kedacore/keda/pull/6864",
+              "number": 6864,
+              "state": "merged",
+              "date": "2025-06-24"
+            },
+            {
+              "title": "refactor external scaler",
+              "url": "https://github.com/kedacore/keda/pull/6829",
+              "number": 6829,
+              "state": "merged",
+              "date": "2025-06-09"
+            },
+            {
+              "title": "Fix bug with datadogNamespace config",
+              "url": "https://github.com/kedacore/keda/pull/6827",
+              "number": 6827,
+              "state": "merged",
+              "date": "2025-06-08"
+            },
+            {
+              "title": "Add option to configure tlsServerName",
+              "url": "https://github.com/kedacore/keda/pull/6820",
+              "number": 6820,
+              "state": "merged",
+              "date": "2025-06-02"
+            },
+            {
+              "title": "Add refactoring for datadog scaler",
+              "url": "https://github.com/kedacore/keda/pull/6552",
+              "number": 6552,
+              "state": "merged",
+              "date": "2025-02-15"
+            },
+            {
+              "title": "Remove deprecated cortexOrgId in prometheus scaler",
+              "url": "https://github.com/kedacore/keda/pull/5990",
+              "number": 5990,
+              "state": "merged",
+              "date": "2024-07-28"
+            },
+            {
+              "title": "Refactor aws dynamodb scaler",
+              "url": "https://github.com/kedacore/keda/pull/5961",
+              "number": 5961,
+              "state": "merged",
+              "date": "2024-07-14"
+            },
+            {
+              "title": "Refactor aws cloudwatch scaler",
+              "url": "https://github.com/kedacore/keda/pull/5852",
+              "number": 5852,
+              "state": "merged",
+              "date": "2024-06-01"
+            },
+            {
+              "title": "Refactor Artemis scaler config",
+              "url": "https://github.com/kedacore/keda/pull/5836",
+              "number": 5836,
+              "state": "merged",
+              "date": "2024-05-29"
+            },
+            {
+              "title": "Refactor arangodb scaler config",
+              "url": "https://github.com/kedacore/keda/pull/5808",
+              "number": 5808,
+              "state": "merged",
+              "date": "2024-05-15"
+            },
+            {
+              "title": "Add logic to scale to zero on invalid offset even with earliest offsetResetPolicy",
+              "url": "https://github.com/kedacore/keda/pull/5689",
+              "number": 5689,
+              "state": "merged",
+              "date": "2024-04-12"
+            },
+            {
+              "title": "Make improvement to `getParameterFromConfigV2`",
+              "url": "https://github.com/kedacore/keda/pull/5391",
+              "number": 5391,
+              "state": "merged",
+              "date": "2024-01-16"
+            },
+            {
+              "title": "chore: add large lag threshold test for Kafka scalers",
+              "url": "https://github.com/kedacore/keda/pull/5361",
+              "number": 5361,
+              "state": "merged",
+              "date": "2024-01-10"
+            },
+            {
+              "title": "Recover dropped commit utility function from `pkg/scalers/scaler.go`",
+              "url": "https://github.com/kedacore/keda/pull/5314",
+              "number": 5314,
+              "state": "merged",
+              "date": "2023-12-23"
+            },
+            {
+              "title": "Create a new common method to parse parameter from config ",
+              "url": "https://github.com/kedacore/keda/pull/5228",
+              "number": 5228,
+              "state": "merged",
+              "date": "2023-11-30"
+            },
+            {
+              "title": "Add unit tests to hashicorpvault handler",
+              "url": "https://github.com/kedacore/keda/pull/5189",
+              "number": 5189,
+              "state": "merged",
+              "date": "2023-11-16"
+            },
+            {
+              "title": "Fix operator panic when spec.hashiCorpVault.credential.serviceAccount is not set",
+              "url": "https://github.com/kedacore/keda/pull/5180",
+              "number": 5180,
+              "state": "merged",
+              "date": "2023-11-12"
+            },
+            {
+              "title": "Add more logs to debug the output of Sarama `DescribeTopics` method",
+              "url": "https://github.com/kedacore/keda/pull/5141",
+              "number": 5141,
+              "state": "merged",
+              "date": "2023-10-30"
+            },
+            {
+              "title": "Cleanup deprecation for v2.13 release",
+              "url": "https://github.com/kedacore/keda/pull/5038",
+              "number": 5038,
+              "state": "merged",
+              "date": "2023-10-02"
+            },
+            {
+              "title": "Add Fix to solace `endpointURL` to query escape special character from `queueName`",
+              "url": "https://github.com/kedacore/keda/pull/4940",
+              "number": 4940,
+              "state": "merged",
+              "date": "2023-09-03"
+            },
+            {
+              "title": "Fix docker build error for go 1.20.5 version",
+              "url": "https://github.com/kedacore/keda/pull/4877",
+              "number": 4877,
+              "state": "merged",
+              "date": "2023-08-13"
+            },
+            {
+              "title": "Deprecation cleanup for 2.12 release",
+              "url": "https://github.com/kedacore/keda/pull/4806",
+              "number": 4806,
+              "state": "merged",
+              "date": "2023-07-17"
+            },
+            {
+              "title": "Pulsar Scaler: fix `msgBacklogThreshold` field being named wrongly as `msgBacklog`",
+              "url": "https://github.com/kedacore/keda/pull/4736",
+              "number": 4736,
+              "state": "merged",
+              "date": "2023-06-24"
+            },
+            {
+              "title": "Kafka Scaler: add back `strings.TrimSpace()` function for saslAuthType",
+              "url": "https://github.com/kedacore/keda/pull/4693",
+              "number": 4693,
+              "state": "merged",
+              "date": "2023-06-16"
+            },
+            {
+              "title": "Support `unsafeSsl` for RabbitMQ scaler",
+              "url": "https://github.com/kedacore/keda/pull/4571",
+              "number": 4571,
+              "state": "merged",
+              "date": "2023-05-24"
+            },
+            {
+              "title": "External Scaler: Add tls options in TriggerAuth metadata",
+              "url": "https://github.com/kedacore/keda/pull/4407",
+              "number": 4407,
+              "state": "merged",
+              "date": "2023-03-26"
+            },
+            {
+              "title": "Fix: broken rendering in create new scaler markdown file",
+              "url": "https://github.com/kedacore/keda/pull/4391",
+              "number": 4391,
+              "state": "merged",
+              "date": "2023-03-20"
+            },
+            {
+              "title": "fix: move `sasl` and `tls` flag to ScaledObject instead of specifying in TriggerAuthentication",
+              "url": "https://github.com/kedacore/keda/pull/4322",
+              "number": 4322,
+              "state": "merged",
+              "date": "2023-03-04"
+            },
+            {
+              "title": "Kafka Scaler: Improve error logging for `GetBlock()` method",
+              "url": "https://github.com/kedacore/keda/pull/4233",
+              "number": 4233,
+              "state": "merged",
+              "date": "2023-02-13"
+            },
+            {
+              "title": "Increase test coverage in `pkg/util`",
+              "url": "https://github.com/kedacore/keda/pull/4213",
+              "number": 4213,
+              "state": "merged",
+              "date": "2023-02-08"
+            },
+            {
+              "title": "Improve error logging for  in Azure Pipelines Scaler",
+              "url": "https://github.com/kedacore/keda/pull/4211",
+              "number": 4211,
+              "state": "merged",
+              "date": "2023-02-08"
+            },
+            {
+              "title": "Refactor tests when moving to k8s.io/client-go v0.26.0",
+              "url": "https://github.com/kedacore/keda/pull/4107",
+              "number": 4107,
+              "state": "merged",
+              "date": "2023-01-14"
+            },
+            {
+              "title": "fix: Logging for cpu memory scaler",
+              "url": "https://github.com/kedacore/keda/pull/4022",
+              "number": 4022,
+              "state": "merged",
+              "date": "2022-12-17"
+            }
+          ]
+        },
+        {
+          "name": "kedacore/keda-docs",
+          "url": "https://github.com/kedacore/keda-docs",
+          "prs_url": "https://github.com/kedacore/keda-docs/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 12,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Add docs for azure pipeline scalers `scaleOnInFlight`",
+              "url": "https://github.com/kedacore/keda-docs/pull/1881",
+              "number": 1881,
+              "state": "merged",
+              "date": "2026-09-20"
+            },
+            {
+              "title": "docs for cache-miss-to-direct-client",
+              "url": "https://github.com/kedacore/keda-docs/pull/1871",
+              "number": 1871,
+              "state": "merged",
+              "date": "2026-09-13"
+            },
+            {
+              "title": "Update doc to configure tlsServerName",
+              "url": "https://github.com/kedacore/keda-docs/pull/1576",
+              "number": 1576,
+              "state": "merged",
+              "date": "2025-06-04"
+            },
+            {
+              "title": "Add `vhostName` to Auth Params RabbitMQ doc",
+              "url": "https://github.com/kedacore/keda-docs/pull/1525",
+              "number": 1525,
+              "state": "merged",
+              "date": "2025-01-20"
+            },
+            {
+              "title": "remove cortexOrgId in the doc for 2.15",
+              "url": "https://github.com/kedacore/keda-docs/pull/1441",
+              "number": 1441,
+              "state": "merged",
+              "date": "2024-07-31"
+            },
+            {
+              "title": "Add documentation for `spec.hashiCorpVault.credential.seviceAccount` default value",
+              "url": "https://github.com/kedacore/keda-docs/pull/1278",
+              "number": 1278,
+              "state": "merged",
+              "date": "2023-12-14"
+            },
+            {
+              "title": "clean up documentation for 2.13 deprecation release",
+              "url": "https://github.com/kedacore/keda-docs/pull/1240",
+              "number": 1240,
+              "state": "merged",
+              "date": "2023-10-05"
+            },
+            {
+              "title": "Remove deprecated `metricName` field in docs for 2.12 release",
+              "url": "https://github.com/kedacore/keda-docs/pull/1205",
+              "number": 1205,
+              "state": "merged",
+              "date": "2023-08-09"
+            },
+            {
+              "title": "Fix vaultUri typo in authentication.md and other minor doc changes",
+              "url": "https://github.com/kedacore/keda-docs/pull/1185",
+              "number": 1185,
+              "state": "merged",
+              "date": "2023-07-13"
+            },
+            {
+              "title": "Add doc changes for allowing `unsafeSsl` feature in RabbitMQ",
+              "url": "https://github.com/kedacore/keda-docs/pull/1136",
+              "number": 1136,
+              "state": "merged",
+              "date": "2023-05-29"
+            },
+            {
+              "title": "docs: Add doc changes for tls argument in external scaler",
+              "url": "https://github.com/kedacore/keda-docs/pull/1133",
+              "number": 1133,
+              "state": "merged",
+              "date": "2023-05-17"
+            },
+            {
+              "title": "Add Doc changes for `enableTls` and `saslAuthType` for Kafka Scaler ScaledObject",
+              "url": "https://github.com/kedacore/keda-docs/pull/1016",
+              "number": 1016,
+              "state": "merged",
+              "date": "2022-12-18"
+            }
+          ]
+        },
+        {
+          "name": "kedacore/charts",
+          "url": "https://github.com/kedacore/charts",
+          "prs_url": "https://github.com/kedacore/charts/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 2,
+          "open": 0,
+          "prs": [
+            {
+              "title": "feat: Add extra args webhook to demonstrate cache-miss-to-direct-client flag usage",
+              "url": "https://github.com/kedacore/charts/pull/902",
+              "number": 902,
+              "state": "merged",
+              "date": "2026-09-13"
+            },
+            {
+              "title": "Allow user to set custom `livenessProbe` and `readinessProbe`",
+              "url": "https://github.com/kedacore/charts/pull/519",
+              "number": 519,
+              "state": "merged",
+              "date": "2023-09-09"
+            }
+          ]
+        },
+        {
+          "name": "kedacore/governance",
+          "url": "https://github.com/kedacore/governance",
+          "prs_url": "https://github.com/kedacore/governance/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 2,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Update member details",
+              "url": "https://github.com/kedacore/governance/pull/134",
+              "number": 134,
+              "state": "merged",
+              "date": "2025-10-03"
+            },
+            {
+              "title": "Change repository contributor role to reviewer role",
+              "url": "https://github.com/kedacore/governance/pull/131",
+              "number": 131,
+              "state": "merged",
+              "date": "2025-07-11"
+            }
+          ]
+        },
+        {
+          "name": "kubernetes-sigs/custom-metrics-apiserver",
+          "url": "https://github.com/kubernetes-sigs/custom-metrics-apiserver",
+          "prs_url": "https://github.com/kubernetes-sigs/custom-metrics-apiserver/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Bump k8s.io/client-go and k8s.io/apiserver to v0.26.0",
+              "url": "https://github.com/kubernetes-sigs/custom-metrics-apiserver/pull/143",
+              "number": 143,
+              "state": "merged",
+              "date": "2023-01-11"
+            }
+          ]
+        },
+        {
+          "name": "dysnix/predictkube-libs",
+          "url": "https://github.com/dysnix/predictkube-libs",
+          "prs_url": "https://github.com/dysnix/predictkube-libs/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Bump k8s.io/client-go to v0.26.0",
+              "url": "https://github.com/dysnix/predictkube-libs/pull/7",
+              "number": 7,
+              "state": "merged",
+              "date": "2022-12-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Apache Iceberg and lakehouse",
+      "icon": "iceberg",
+      "summary": "Table format, catalogs, query engines, and lakehouse integrations.",
+      "merged": 44,
+      "open": 2,
+      "repos": [
+        {
+          "name": "apache/iceberg-go",
+          "url": "https://github.com/apache/iceberg-go",
+          "prs_url": "https://github.com/apache/iceberg-go/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 32,
+          "open": 0,
+          "prs": [
+            {
+              "title": "fix(table): Propagate snapshotbyID error in snapshot summaries",
+              "url": "https://github.com/apache/iceberg-go/pull/1201",
+              "number": 1201,
+              "state": "merged",
+              "date": "2026-06-14"
+            },
+            {
+              "title": "fix(table): propagate manifest evaluator errors during scan planning",
+              "url": "https://github.com/apache/iceberg-go/pull/1172",
+              "number": 1172,
+              "state": "merged",
+              "date": "2026-06-07"
+            },
+            {
+              "title": "fix(manifest): Fix minsequencenumber handling zero value",
+              "url": "https://github.com/apache/iceberg-go/pull/1147",
+              "number": 1147,
+              "state": "merged",
+              "date": "2026-05-31"
+            },
+            {
+              "title": "feat(table): strengthen orphan-cleanup stats referenced-set tests and document empty-path guard",
+              "url": "https://github.com/apache/iceberg-go/pull/856",
+              "number": 856,
+              "state": "merged",
+              "date": "2026-04-06"
+            },
+            {
+              "title": "feat(table): Add OpReplace to updateSnapshotSummaries",
+              "url": "https://github.com/apache/iceberg-go/pull/853",
+              "number": 853,
+              "state": "merged",
+              "date": "2026-04-04"
+            },
+            {
+              "title": "feat(table): Add statistics files to orphan cleanup referenced set",
+              "url": "https://github.com/apache/iceberg-go/pull/848",
+              "number": 848,
+              "state": "merged",
+              "date": "2026-04-03"
+            },
+            {
+              "title": "feate(hive): Add Create View for Hive catalog",
+              "url": "https://github.com/apache/iceberg-go/pull/788",
+              "number": 788,
+              "state": "merged",
+              "date": "2026-03-15"
+            },
+            {
+              "title": "feat(hive): Add support for view operations in hvie catalog",
+              "url": "https://github.com/apache/iceberg-go/pull/742",
+              "number": 742,
+              "state": "merged",
+              "date": "2026-02-18"
+            },
+            {
+              "title": "feat(table): Add support for row lineage in v3",
+              "url": "https://github.com/apache/iceberg-go/pull/735",
+              "number": 735,
+              "state": "merged",
+              "date": "2026-02-17"
+            },
+            {
+              "title": "feat(types): Support Unknown Type for v3 table spec",
+              "url": "https://github.com/apache/iceberg-go/pull/605",
+              "number": 605,
+              "state": "merged",
+              "date": "2025-10-19"
+            },
+            {
+              "title": "feat(table): Table Metadata V3 support",
+              "url": "https://github.com/apache/iceberg-go/pull/585",
+              "number": 585,
+              "state": "merged",
+              "date": "2025-10-02"
+            },
+            {
+              "title": "feat(manifest): implement missing method `NewManifestListWriterV3`",
+              "url": "https://github.com/apache/iceberg-go/pull/569",
+              "number": 569,
+              "state": "merged",
+              "date": "2025-09-18"
+            },
+            {
+              "title": "feat(manifest): Extent manifest to support iceberg v3 format",
+              "url": "https://github.com/apache/iceberg-go/pull/560",
+              "number": 560,
+              "state": "merged",
+              "date": "2025-09-09"
+            },
+            {
+              "title": "feate(table): Add time travel functionality",
+              "url": "https://github.com/apache/iceberg-go/pull/548",
+              "number": 548,
+              "state": "merged",
+              "date": "2025-08-24"
+            },
+            {
+              "title": "feat(table): Add cleanup orphan files features",
+              "url": "https://github.com/apache/iceberg-go/pull/525",
+              "number": 525,
+              "state": "merged",
+              "date": "2025-08-04"
+            },
+            {
+              "title": "feat (cli): Add Support CreateTableOpt with table properties, partition spec & sort order",
+              "url": "https://github.com/apache/iceberg-go/pull/475",
+              "number": 475,
+              "state": "merged",
+              "date": "2025-07-05"
+            },
+            {
+              "title": "fix(cli/rest): Add custom scope for rest cli when using with Oauth",
+              "url": "https://github.com/apache/iceberg-go/pull/461",
+              "number": 461,
+              "state": "merged",
+              "date": "2025-06-12"
+            },
+            {
+              "title": "feat(catalog/sql): Add integration test for sql catalog",
+              "url": "https://github.com/apache/iceberg-go/pull/450",
+              "number": 450,
+              "state": "merged",
+              "date": "2025-06-03"
+            },
+            {
+              "title": "feat(catalog/sql): Add views related ops",
+              "url": "https://github.com/apache/iceberg-go/pull/414",
+              "number": 414,
+              "state": "merged",
+              "date": "2025-05-01"
+            },
+            {
+              "title": "feat(catalog/rest): Add create view integration test",
+              "url": "https://github.com/apache/iceberg-go/pull/387",
+              "number": 387,
+              "state": "merged",
+              "date": "2025-04-09"
+            },
+            {
+              "title": "feat (catalog/rest): Add create view for rest catalog",
+              "url": "https://github.com/apache/iceberg-go/pull/376",
+              "number": 376,
+              "state": "merged",
+              "date": "2025-04-03"
+            },
+            {
+              "title": " feat: (catalog/glue): Add RegisterTable method in Glue catalog",
+              "url": "https://github.com/apache/iceberg-go/pull/359",
+              "number": 359,
+              "state": "merged",
+              "date": "2025-03-23"
+            },
+            {
+              "title": "feat: (catalog/glue): Fix glue table type",
+              "url": "https://github.com/apache/iceberg-go/pull/333",
+              "number": 333,
+              "state": "merged",
+              "date": "2025-03-15"
+            },
+            {
+              "title": "feat: (catalog/glue) Add support for CreateTable",
+              "url": "https://github.com/apache/iceberg-go/pull/326",
+              "number": 326,
+              "state": "merged",
+              "date": "2025-03-06"
+            },
+            {
+              "title": "ci(golangci-lint) :Add golangci linter",
+              "url": "https://github.com/apache/iceberg-go/pull/315",
+              "number": 315,
+              "state": "merged",
+              "date": "2025-02-23"
+            },
+            {
+              "title": "feat(catalog/glue): add checkNamespaceExist",
+              "url": "https://github.com/apache/iceberg-go/pull/312",
+              "number": 312,
+              "state": "merged",
+              "date": "2025-02-20"
+            },
+            {
+              "title": "feat(catalog): Add pagination for list table operation across different catalog types",
+              "url": "https://github.com/apache/iceberg-go/pull/306",
+              "number": 306,
+              "state": "merged",
+              "date": "2025-02-16"
+            },
+            {
+              "title": "feat(catalog/rest): Add support for view related operations",
+              "url": "https://github.com/apache/iceberg-go/pull/290",
+              "number": 290,
+              "state": "merged",
+              "date": "2025-02-06"
+            },
+            {
+              "title": "Add test for RegisterTable method",
+              "url": "https://github.com/apache/iceberg-go/pull/280",
+              "number": 280,
+              "state": "merged",
+              "date": "2025-01-30"
+            },
+            {
+              "title": "Add CheckTableExists method for rest.go",
+              "url": "https://github.com/apache/iceberg-go/pull/277",
+              "number": 277,
+              "state": "merged",
+              "date": "2025-01-28"
+            },
+            {
+              "title": "ci(catalog): Add tests for checkNamespaceExists method",
+              "url": "https://github.com/apache/iceberg-go/pull/274",
+              "number": 274,
+              "state": "merged",
+              "date": "2025-01-26"
+            },
+            {
+              "title": "ci(catalog): Improvement to unittest cases in catalog/registry.go",
+              "url": "https://github.com/apache/iceberg-go/pull/264",
+              "number": 264,
+              "state": "merged",
+              "date": "2025-01-21"
+            }
+          ]
+        },
+        {
+          "name": "apache/terraform-provider-iceberg",
+          "url": "https://github.com/apache/terraform-provider-iceberg",
+          "prs_url": "https://github.com/apache/terraform-provider-iceberg/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 7,
+          "open": 2,
+          "prs": [
+            {
+              "title": "fix(schema): Prevent moving a field ID between parent structs",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/158",
+              "number": 158,
+              "state": "open",
+              "date": "2026-10-31"
+            },
+            {
+              "title": "Preserve identifier field ids",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/140",
+              "number": 140,
+              "state": "open",
+              "date": "2026-10-18"
+            },
+            {
+              "title": "feat(table):Add complete optimistic-concurrency requirements",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/134",
+              "number": 134,
+              "state": "merged",
+              "date": "2026-10-15"
+            },
+            {
+              "title": "Add `iceberg_tables` data source",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/71",
+              "number": 71,
+              "state": "merged",
+              "date": "2026-07-12"
+            },
+            {
+              "title": "Fix(bug): Fix bug in precommit hook for golangci-lint",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/58",
+              "number": 58,
+              "state": "merged",
+              "date": "2026-06-16"
+            },
+            {
+              "title": "Add data source for iceberg namespace",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/55",
+              "number": 55,
+              "state": "merged",
+              "date": "2026-06-13"
+            },
+            {
+              "title": "Add data source table",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/41",
+              "number": 41,
+              "state": "merged",
+              "date": "2026-05-04"
+            },
+            {
+              "title": "Add dependabot and bump go lint and test version",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/18",
+              "number": 18,
+              "state": "merged",
+              "date": "2026-03-08"
+            },
+            {
+              "title": "Add resource polaris_principal",
+              "url": "https://github.com/apache/terraform-provider-iceberg/pull/16",
+              "number": 16,
+              "state": "merged",
+              "date": "2026-03-01"
+            }
+          ]
+        },
+        {
+          "name": "apache/iceberg",
+          "url": "https://github.com/apache/iceberg",
+          "prs_url": "https://github.com/apache/iceberg/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Update the docs for working with Flink and REST catalog",
+              "url": "https://github.com/apache/iceberg/pull/12726",
+              "number": 12726,
+              "state": "merged",
+              "date": "2025-04-05"
+            }
+          ]
+        },
+        {
+          "name": "lakekeeper/lakekeeper",
+          "url": "https://github.com/lakekeeper/lakekeeper",
+          "prs_url": "https://github.com/lakekeeper/lakekeeper/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 2,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Make developer guide clearer",
+              "url": "https://github.com/lakekeeper/lakekeeper/pull/1265",
+              "number": 1265,
+              "state": "merged",
+              "date": "2025-07-30"
+            },
+            {
+              "title": "Add unittest for PaginateToken",
+              "url": "https://github.com/lakekeeper/lakekeeper/pull/1246",
+              "number": 1246,
+              "state": "merged",
+              "date": "2025-07-17"
+            }
+          ]
+        },
+        {
+          "name": "apache/datafusion",
+          "url": "https://github.com/apache/datafusion",
+          "prs_url": "https://github.com/apache/datafusion/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Fix invalid ref in UserDefinedLogicalNodeCore doc",
+              "url": "https://github.com/apache/datafusion/pull/12396",
+              "number": 12396,
+              "state": "merged",
+              "date": "2024-09-09"
+            }
+          ]
+        },
+        {
+          "name": "open-metadata/openmetadata-helm-charts",
+          "url": "https://github.com/open-metadata/openmetadata-helm-charts",
+          "prs_url": "https://github.com/open-metadata/openmetadata-helm-charts/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "openmetadata: Add ability to disable `deploy-pipelines` and `reindex` cronjobs in `values.yaml` file",
+              "url": "https://github.com/open-metadata/openmetadata-helm-charts/pull/388",
+              "number": 388,
+              "state": "merged",
+              "date": "2025-10-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Streaming data",
+      "icon": "stream",
+      "summary": "Kafka, Flink, Pinot, and related streaming infrastructure.",
+      "merged": 8,
+      "open": 0,
+      "repos": [
+        {
+          "name": "confluentinc/kafka-connect-storage-cloud",
+          "url": "https://github.com/confluentinc/kafka-connect-storage-cloud",
+          "prs_url": "https://github.com/confluentinc/kafka-connect-storage-cloud/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Add suport for custom S3 object tagging",
+              "url": "https://github.com/confluentinc/kafka-connect-storage-cloud/pull/690",
+              "number": 690,
+              "state": "merged",
+              "date": "2023-09-30"
+            }
+          ]
+        },
+        {
+          "name": "Mongey/terraform-provider-kafka",
+          "url": "https://github.com/Mongey/terraform-provider-kafka",
+          "prs_url": "https://github.com/Mongey/terraform-provider-kafka/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Feature data source kafka topic list + Fix acceptance test",
+              "url": "https://github.com/Mongey/terraform-provider-kafka/pull/217",
+              "number": 217,
+              "state": "merged",
+              "date": "2021-12-26"
+            }
+          ]
+        },
+        {
+          "name": "apache/pinot",
+          "url": "https://github.com/apache/pinot",
+          "prs_url": "https://github.com/apache/pinot/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 3,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Add more unit test for `AbstractMetricsTest`",
+              "url": "https://github.com/apache/pinot/pull/13697",
+              "number": 13697,
+              "state": "merged",
+              "date": "2024-07-27"
+            },
+            {
+              "title": "Add config option for timezone",
+              "url": "https://github.com/apache/pinot/pull/12386",
+              "number": 12386,
+              "state": "merged",
+              "date": "2024-02-08"
+            },
+            {
+              "title": "Clean up arbitrary sleep in `GrpcBrokerClusterIntegrationTest`",
+              "url": "https://github.com/apache/pinot/pull/12379",
+              "number": 12379,
+              "state": "merged",
+              "date": "2024-02-06"
+            }
+          ]
+        },
+        {
+          "name": "pinot-contrib/pinot-docs",
+          "url": "https://github.com/pinot-contrib/pinot-docs",
+          "prs_url": "https://github.com/pinot-contrib/pinot-docs/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 2,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Add custom pinot timezone instruction",
+              "url": "https://github.com/pinot-contrib/pinot-docs/pull/295",
+              "number": 295,
+              "state": "merged",
+              "date": "2024-02-26"
+            },
+            {
+              "title": "Update kubernetes-quickstart.md file",
+              "url": "https://github.com/pinot-contrib/pinot-docs/pull/286",
+              "number": 286,
+              "state": "merged",
+              "date": "2024-02-03"
+            }
+          ]
+        },
+        {
+          "name": "apache/flink-kubernetes-operator",
+          "url": "https://github.com/apache/flink-kubernetes-operator",
+          "prs_url": "https://github.com/apache/flink-kubernetes-operator/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "[FLINK-37242] Add labels for flink-operator-webhook-service",
+              "url": "https://github.com/apache/flink-kubernetes-operator/pull/939",
+              "number": 939,
+              "state": "merged",
+              "date": "2025-01-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HashiCorp and infrastructure",
+      "icon": "infra",
+      "summary": "Nomad, Consul, and Terraform providers used to run platforms.",
+      "merged": 25,
+      "open": 0,
+      "repos": [
+        {
+          "name": "hashicorp/nomad",
+          "url": "https://github.com/hashicorp/nomad",
+          "prs_url": "https://github.com/hashicorp/nomad/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 16,
+          "open": 0,
+          "prs": [
+            {
+              "title": "docs: Update the order of docker auth method",
+              "url": "https://github.com/hashicorp/nomad/pull/18399",
+              "number": 18399,
+              "state": "merged",
+              "date": "2023-09-06"
+            },
+            {
+              "title": "Add unit test for api/deployments.go",
+              "url": "https://github.com/hashicorp/nomad/pull/18380",
+              "number": 18380,
+              "state": "merged",
+              "date": "2023-09-03"
+            },
+            {
+              "title": "Fix terraform syntax in Azure example due to deprecated tf resource arguments",
+              "url": "https://github.com/hashicorp/nomad/pull/17497",
+              "number": 17497,
+              "state": "merged",
+              "date": "2023-06-12"
+            },
+            {
+              "title": "Add check for missing `path` in client `host_volume` config",
+              "url": "https://github.com/hashicorp/nomad/pull/17393",
+              "number": 17393,
+              "state": "merged",
+              "date": "2023-06-02"
+            },
+            {
+              "title": "doc: Update `nomad fmt` doc to run against non-deprecated HCL2 jobspec only",
+              "url": "https://github.com/hashicorp/nomad/pull/16435",
+              "number": 16435,
+              "state": "merged",
+              "date": "2023-03-11"
+            },
+            {
+              "title": "Add new test case for force-leave",
+              "url": "https://github.com/hashicorp/nomad/pull/16260",
+              "number": 16260,
+              "state": "merged",
+              "date": "2023-02-25"
+            },
+            {
+              "title": "docs: Fix missing `namespace`  query parameter in job doc",
+              "url": "https://github.com/hashicorp/nomad/pull/16233",
+              "number": 16233,
+              "state": "merged",
+              "date": "2023-02-20"
+            },
+            {
+              "title": "Fix unsorted Node value in `nomad operator raft list-peers` command",
+              "url": "https://github.com/hashicorp/nomad/pull/16221",
+              "number": 16221,
+              "state": "merged",
+              "date": "2023-02-18"
+            },
+            {
+              "title": "Fix unbold header `Device Group Attributes` and remove unused var in  func `nodeCSIVolumeNames`",
+              "url": "https://github.com/hashicorp/nomad/pull/16138",
+              "number": 16138,
+              "state": "merged",
+              "date": "2023-02-12"
+            },
+            {
+              "title": "Add `-json` and `-t` flag for  `nomad acl token create` command",
+              "url": "https://github.com/hashicorp/nomad/pull/16055",
+              "number": 16055,
+              "state": "merged",
+              "date": "2023-02-04"
+            },
+            {
+              "title": "doc: specifiy the default output is of json format for `nomad quota inspect` command",
+              "url": "https://github.com/hashicorp/nomad/pull/15984",
+              "number": 15984,
+              "state": "merged",
+              "date": "2023-01-31"
+            },
+            {
+              "title": "Fix documentation for `meta` block: string replacement in key from `-` to `_`",
+              "url": "https://github.com/hashicorp/nomad/pull/15940",
+              "number": 15940,
+              "state": "merged",
+              "date": "2023-01-29"
+            },
+            {
+              "title": "fix bug in nomad fmt -check does not return error code",
+              "url": "https://github.com/hashicorp/nomad/pull/15797",
+              "number": 15797,
+              "state": "merged",
+              "date": "2023-01-16"
+            },
+            {
+              "title": "fix: Make agent syslog log level inherit from Nomad agent log",
+              "url": "https://github.com/hashicorp/nomad/pull/15625",
+              "number": 15625,
+              "state": "merged",
+              "date": "2022-12-25"
+            },
+            {
+              "title": "fix: `stale` querystring parameter value as boolean",
+              "url": "https://github.com/hashicorp/nomad/pull/15605",
+              "number": 15605,
+              "state": "merged",
+              "date": "2022-12-21"
+            },
+            {
+              "title": "cli: Add a nomad operator client state command",
+              "url": "https://github.com/hashicorp/nomad/pull/15469",
+              "number": 15469,
+              "state": "merged",
+              "date": "2022-12-04"
+            }
+          ]
+        },
+        {
+          "name": "hashicorp/consul",
+          "url": "https://github.com/hashicorp/consul",
+          "prs_url": "https://github.com/hashicorp/consul/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 8,
+          "open": 0,
+          "prs": [
+            {
+              "title": "docs: Fix broken doc in consul-k8s upgrade page",
+              "url": "https://github.com/hashicorp/consul/pull/16852",
+              "number": 16852,
+              "state": "merged",
+              "date": "2023-04-03"
+            },
+            {
+              "title": "Add missing doc for gRPC TLS",
+              "url": "https://github.com/hashicorp/consul/pull/16161",
+              "number": 16161,
+              "state": "merged",
+              "date": "2023-02-05"
+            },
+            {
+              "title": "Fixing CLI ACL token processing unexpected precedence",
+              "url": "https://github.com/hashicorp/consul/pull/15274",
+              "number": 15274,
+              "state": "merged",
+              "date": "2022-11-07"
+            },
+            {
+              "title": "Fix Consul KV CLI 'GET' flags 'keys' and 'recurse' to be set together",
+              "url": "https://github.com/hashicorp/consul/pull/13493",
+              "number": 13493,
+              "state": "merged",
+              "date": "2022-06-19"
+            },
+            {
+              "title": "URL-encode/decode resource names for HTTP API part 5",
+              "url": "https://github.com/hashicorp/consul/pull/12297",
+              "number": 12297,
+              "state": "merged",
+              "date": "2022-02-09"
+            },
+            {
+              "title": "Add api changes to agent endpoint for part 2",
+              "url": "https://github.com/hashicorp/consul/pull/12150",
+              "number": 12150,
+              "state": "merged",
+              "date": "2022-01-21"
+            },
+            {
+              "title": "URL-encode/decode resource names for HTTP API part 3",
+              "url": "https://github.com/hashicorp/consul/pull/12103",
+              "number": 12103,
+              "state": "merged",
+              "date": "2022-01-16"
+            },
+            {
+              "title": "URL-encode/decode resource names for HTTP API part 2",
+              "url": "https://github.com/hashicorp/consul/pull/11957",
+              "number": 11957,
+              "state": "merged",
+              "date": "2022-01-06"
+            }
+          ]
+        },
+        {
+          "name": "civo/terraform-provider-civo",
+          "url": "https://github.com/civo/terraform-provider-civo",
+          "prs_url": "https://github.com/civo/terraform-provider-civo/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Allow civo_dns_domain_name resource to import using both domain name and domain id",
+              "url": "https://github.com/civo/terraform-provider-civo/pull/447",
+              "number": 447,
+              "state": "merged",
+              "date": "2026-11-24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Platform, security, and GitOps",
+      "icon": "platform",
+      "summary": "Cluster operations, policy, secrets, and delivery tooling.",
+      "merged": 6,
+      "open": 1,
+      "repos": [
+        {
+          "name": "argoproj/argo-cd",
+          "url": "https://github.com/argoproj/argo-cd",
+          "prs_url": "https://github.com/argoproj/argo-cd/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 2,
+          "open": 0,
+          "prs": [
+            {
+              "title": "feat(cli): Add examples to `argocd proj role` cli family",
+              "url": "https://github.com/argoproj/argo-cd/pull/15875",
+              "number": 15875,
+              "state": "merged",
+              "date": "2023-10-08"
+            },
+            {
+              "title": "feat(cli): Add example to `--help` output 1",
+              "url": "https://github.com/argoproj/argo-cd/pull/15782",
+              "number": 15782,
+              "state": "merged",
+              "date": "2023-10-02"
+            }
+          ]
+        },
+        {
+          "name": "open-policy-agent/gatekeeper",
+          "url": "https://github.com/open-policy-agent/gatekeeper",
+          "prs_url": "https://github.com/open-policy-agent/gatekeeper/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 0,
+          "open": 1,
+          "prs": [
+            {
+              "title": "fix(chart): Add podSecurityContext to helm hook chart",
+              "url": "https://github.com/open-policy-agent/gatekeeper/pull/4910",
+              "number": 4910,
+              "state": "open",
+              "date": "2026-11-08"
+            }
+          ]
+        },
+        {
+          "name": "CrowdStrike/falcon-helm",
+          "url": "https://github.com/CrowdStrike/falcon-helm",
+          "prs_url": "https://github.com/CrowdStrike/falcon-helm/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Parameterise the hard limit on pods in ResourceQuota object",
+              "url": "https://github.com/CrowdStrike/falcon-helm/pull/242",
+              "number": 242,
+              "state": "merged",
+              "date": "2023-12-04"
+            }
+          ]
+        },
+        {
+          "name": "jopenlibs/vault-java-driver",
+          "url": "https://github.com/jopenlibs/vault-java-driver",
+          "prs_url": "https://github.com/jopenlibs/vault-java-driver/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 2,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Add overloading method loginByKubernetes() with custom authPath",
+              "url": "https://github.com/jopenlibs/vault-java-driver/pull/29",
+              "number": 29,
+              "state": "merged",
+              "date": "2023-04-16"
+            },
+            {
+              "title": "Add custom Vault Authentication Path when using k8s login method",
+              "url": "https://github.com/jopenlibs/vault-java-driver/pull/27",
+              "number": 27,
+              "state": "merged",
+              "date": "2023-03-29"
+            }
+          ]
+        },
+        {
+          "name": "lensesio/secret-provider",
+          "url": "https://github.com/lensesio/secret-provider",
+          "prs_url": "https://github.com/lensesio/secret-provider/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 1,
+          "open": 0,
+          "prs": [
+            {
+              "title": "Fix issue with K8s log in with custom Vault path",
+              "url": "https://github.com/lensesio/secret-provider/pull/51",
+              "number": 51,
+              "state": "merged",
+              "date": "2023-04-16"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

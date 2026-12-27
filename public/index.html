@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Data engineer and open source contributor working on streaming systems, Kubernetes, and lakehouse infrastructure." />
+  <meta name="theme-color" content="#102027" />
+  <title>Thanh Tung Dao</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css" />
+  <link rel="icon" href="/images/avatar.png" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">Thanh Tung Dao</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/#talks">Talks</a>
+        <a href="/#writing">Writing</a>
+        <a href="/#opensource">Open source</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    
+
+
+<section class="hero wrap">
+  <img class="avatar" src="/images/avatar.png" alt="Portrait of Thanh Tung Dao" width="148" height="148" />
+  <div class="hero-copy">
+    <p class="eyebrow">London, United Kingdom</p>
+    <h1>Thanh Tung Dao</h1>
+    <p class="role">Data Engineer, Data DevEx &amp; Infrastructure</p>
+    <p class="bio">I build and operate data platforms, and I spend a lot of time in open source around Kafka, Kubernetes autoscaling, Apache Iceberg, and GPU scheduling. I am a KEDA repository reviewer and I enjoy turning production lessons into talks, writing, and upstream patches.</p>
+    <ul class="social">
+      
+      <li>
+        <a href="https:&#x2F;&#x2F;github.com&#x2F;dttung2905" rel="noopener noreferrer">
+          
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1a3.6 3.6 0 0 1 .1 2.7 3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+  
+</span>
+
+          GitHub
+        </a>
+      </li>
+      
+      <li>
+        <a href="https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;dttung2905" rel="noopener noreferrer">
+          
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 9H4V20h2.5V9ZM5.2 4A1.6 1.6 0 1 0 5.2 7.2 1.6 1.6 0 0 0 5.2 4ZM20 20h-2.5v-5.6c0-1.8-.7-2.4-1.8-2.4s-1.9.8-1.9 2.5V20H11.3V9h2.4v1.5c.5-.9 1.6-1.8 3.3-1.8 2.3 0 3.9 1.4 3.9 4.5V20Z"/></svg>
+  
+</span>
+
+          LinkedIn
+        </a>
+      </li>
+      
+      <li>
+        <a href="https:&#x2F;&#x2F;www.kaggle.com&#x2F;dttung2905" rel="noopener noreferrer">
+          
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.8 23.9c0 .1-.1.1-.3.1h-3.1c-.2 0-.4-.1-.5-.2l-5.2-6.6-1.4 1.4v5.1c0 .2-.1.4-.4.4H5.5c-.2 0-.4-.2-.4-.4V.4c0-.2.2-.4.4-.4h2.4c.3 0 .4.2.4.4v14.3l6.2-6.3c.2-.2.3-.2.5-.2h3.2c.2 0 .3.1.3.2s0 .3 0 .3l-6.6 6.3 6.9 8.5c.1.1.1.2.1.4Z"/></svg>
+  
+</span>
+
+          Kaggle
+        </a>
+      </li>
+      
+    </ul>
+  </div>
+</section>
+
+<section id="talks" class="section wrap">
+  <div class="section-head">
+    
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/><path d="M8 21h8"/></svg>
+  
+</span>
+
+    <div>
+      <p class="eyebrow">Speaking</p>
+      <h2>Talks</h2>
+    </div>
+  </div>
+  <div class="card-list">
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/><path d="M8 21h8"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">22 Oct 2025 · London, United Kingdom</p>
+        <h3><a href="https:&#x2F;&#x2F;luma.com&#x2F;ahjyw6it" rel="noopener noreferrer">Gophers on Iceberg table maintenance and heading towards v3 specs</a></h3>
+        <p class="card-kicker">Apache Iceberg Europe Community Meetup · KEDA reviewer &#x2F; iceberg-go contributor</p>
+        <p>Table maintenance in iceberg-go, including compaction, snapshot expiration, and time travel, plus the work of adopting the Iceberg v3 specification.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/><path d="M8 21h8"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">25 Jun 2025 · Cloudflare, London</p>
+        <h3><a href="https:&#x2F;&#x2F;luma.com&#x2F;jbw4a35m" rel="noopener noreferrer">Gophers at the tip of the Iceberg</a></h3>
+        <p class="card-kicker">Data Night London, hosted by Cloudflare &amp; RisingWave · Senior Software Engineer, SumUp</p>
+        <p>A lighting talk on building and using Apache Iceberg from Go, and what that looks like for engineers working close to the table format.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/><path d="M8 21h8"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">24 Apr 2023 · Grab HQ, Singapore</p>
+        <h3><a href="https:&#x2F;&#x2F;www.meetup.com&#x2F;singapore-kafka-meetup&#x2F;events&#x2F;292721997&#x2F;" rel="noopener noreferrer">KIP 392: Allow Consumer to fetch from closest replica</a></h3>
+        <p class="card-kicker">Apache Kafka Meetup Singapore · Senior Software Engineer, Grab</p>
+        <p>How fetching from the closest follower replica can cut cross-AZ traffic costs in multi-AZ Kafka clusters, and the tradeoffs of enabling KIP-392 on existing workloads.</p>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+<section id="writing" class="section wrap">
+  <div class="section-head">
+    
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+
+    <div>
+      <p class="eyebrow">Writing</p>
+      <h2>Blog posts</h2>
+    </div>
+  </div>
+  <div class="card-list two-col">
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">19 Nov 2023 · Medium</p>
+        <h3><a href="https:&#x2F;&#x2F;dttung2905.medium.com&#x2F;setting-up-cilium-clustermesh-with-helm-tips-and-gotchas-moments-e6b35c3d54a9" rel="noopener noreferrer">Setting Up Cilium Clustermesh with Helm: tips and gotcha’s moments</a></h3>
+        <p>Notes from setting up Cilium Clustermesh with Helm and GitOps, including firewall rules, DNS, TLS SANs, and cluster IDs.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">7 Dec 2022 · Grab Engineering</p>
+        <h3><a href="https:&#x2F;&#x2F;engineering.grab.com&#x2F;zero-trust-with-kafka" rel="noopener noreferrer">Zero trust with Kafka</a></h3>
+        <p>How Grab moved Kafka from network-based access control to mTLS, short-lived Vault certificates, and OPA policy-based authorization on Kubernetes.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">5 Nov 2022 · Medium</p>
+        <h3><a href="https:&#x2F;&#x2F;dttung2905.medium.com&#x2F;kafka-internals-kip-651-using-pem-certificate-for-ssl-listener-679b56cc9c59" rel="noopener noreferrer">Kafka Internals: KIP-651 Using PEM certificate for SSL listener</a></h3>
+        <p>How to configure Kafka SSL listeners with PEM certificates after KIP-651, filling the gaps in the official docs.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">9 Jul 2022 · Medium</p>
+        <h3><a href="https:&#x2F;&#x2F;dttung2905.medium.com&#x2F;managing-kubernetes-cluster-at-scale-cluster-overprovisioning-b62e5afdc54b" rel="noopener noreferrer">Managing Kubernetes Cluster At Scale: Cluster Overprovisioning</a></h3>
+        <p>Using pause pods, priority, and cluster-proportional autoscaling so workloads do not wait minutes for Cluster Autoscaler to add nodes.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">24 Apr 2022 · Medium</p>
+        <h3><a href="https:&#x2F;&#x2F;dttung2905.medium.com&#x2F;debezium-kafka-and-transactional-outbox-the-challenges-bc955c1a2ad8" rel="noopener noreferrer">Debezium, Kafka and Transactional Outbox — The challenges</a></h3>
+        <p>Production lessons from running Debezium connectors, including outbox offsets, database cutovers, and large DML bursts.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">6 Apr 2022 · Grab Engineering</p>
+        <h3><a href="https:&#x2F;&#x2F;engineering.grab.com&#x2F;kafka-connect" rel="noopener noreferrer">How Kafka Connect helps move data seamlessly</a></h3>
+        <p>Using Kafka Connect, Debezium, and MirrorMaker 2 to move data in and out of Kafka for CDC, disaster recovery, and cross-cloud ingestion.</p>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="card-icon">
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 12h8"/><path d="M8 16h6"/></svg>
+  
+</span>
+</div>
+      <div>
+        <p class="meta">14 Aug 2021 · Medium</p>
+        <h3><a href="https:&#x2F;&#x2F;dttung2905.medium.com&#x2F;kafka-internals-client-dns-lookup-c993955810e3" rel="noopener noreferrer">Kafka Internals: client dns lookup</a></h3>
+        <p>Why Kafka client DNS lookup behavior matters in cloud environments, and how use_all_dns_ips reduces connection failures.</p>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+<section id="opensource" class="section wrap">
+  <div class="section-head">
+    
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6"/><path d="M8 7.2 16.2 11"/><path d="M8 16.8 16.2 13"/></svg>
+  
+</span>
+
+    <div>
+      <p class="eyebrow">Open source</p>
+      <h2>Contributions by area</h2>
+      <p class="section-lead">Grouped from GitHub pull requests by <a href="https://github.com/dttung2905">dttung2905</a>. Last updated 2026-12-27.</p>
+    </div>
+  </div>
+
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6"/><path d="M8 7.2 16.2 11"/><path d="M8 16.8 16.2 13"/></svg>
+  
+</span>
+
+        <div>
+          <h3>Curated resources</h3>
+          <p>Learning lists I maintain for Kafka and Flink in production.</p>
+        </div>
+      </div>
+    </div>
+    <div class="repo-grid">
+      
+      <article class="repo-card">
+        <div class="repo-card-head">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;dttung2905&#x2F;kafka-in-production" rel="noopener noreferrer">dttung2905&#x2F;kafka-in-production</a>
+          <span>991 stars</span>
+        </div>
+        <p class="repo-summary">Tech blogs and talks by companies that run Apache Kafka in production.</p>
+      </article>
+      
+      <article class="repo-card">
+        <div class="repo-card-head">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;dttung2905&#x2F;flink-at-scale" rel="noopener noreferrer">dttung2905&#x2F;flink-at-scale</a>
+          <span>203 stars</span>
+        </div>
+        <p class="repo-summary">Tech blogs and talks by companies that run Apache Flink in production.</p>
+      </article>
+      
+    </div>
+  </section>
+
+  
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="7" width="16" height="10" rx="2"/><path d="M8 7V5"/><path d="M16 7V5"/><path d="M8 19v-2"/><path d="M16 19v-2"/><path d="M9 12h6"/></svg>
+  
+</span>
+
+        <div>
+          <h3>AI scheduling and GPUs</h3>
+          <p>KAI Scheduler, GPU isolation, and NVIDIA Kubernetes operators.</p>
+        </div>
+      </div>
+      <p class="oss-counts">40 merged · 5 open</p>
+    </div>
+
+    <ul class="repo-list">
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;kai-scheduler&#x2F;KAI-Scheduler" rel="noopener noreferrer">kai-scheduler&#x2F;KAI-Scheduler</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;kai-scheduler&#x2F;KAI-Scheduler&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">31 merged · 5 open</a>
+        </div>
+        
+        <ul class="pr-list">
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;kai-scheduler&#x2F;KAI-Scheduler&#x2F;pull&#x2F;3155" rel="noopener noreferrer">Fix(operator): Scheduler shards with empty or duplicate `partitionLabelValue` no longer share a leader-election Lease</a>
+            </li>
+            
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;kai-scheduler&#x2F;KAI-Scheduler&#x2F;pull&#x2F;3119" rel="noopener noreferrer">Fix(operator): Allow queue-controller and podgroup-controller webhook to have custom TargetPort setting</a>
+            </li>
+            
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;kai-scheduler&#x2F;KAI-Scheduler&#x2F;pull&#x2F;2961" rel="noopener noreferrer">fix(operator): Fix custom webhook names get 403 on update&#x2F;delete</a>
+            </li>
+            
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;kai-scheduler&#x2F;KAI-Scheduler&#x2F;pull&#x2F;2857" rel="noopener noreferrer">Fix(operator): failed reconcile still sets Ready=True and &quot;Reconciliation completed successfully&quot;</a>
+            </li>
+            
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;kai-scheduler&#x2F;KAI-Scheduler&#x2F;pull&#x2F;2438" rel="noopener noreferrer">fix(scheduler): don&#x27;t preempt victims on nodes the preemptor never uses</a>
+            </li>
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+        </ul>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;Project-HAMi&#x2F;KAI-resource-isolator" rel="noopener noreferrer">Project-HAMi&#x2F;KAI-resource-isolator</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;Project-HAMi&#x2F;KAI-resource-isolator&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">6 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;NVIDIA&#x2F;gpu-operator" rel="noopener noreferrer">NVIDIA&#x2F;gpu-operator</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;NVIDIA&#x2F;gpu-operator&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;datreeio&#x2F;CRDs-catalog" rel="noopener noreferrer">datreeio&#x2F;CRDs-catalog</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;datreeio&#x2F;CRDs-catalog&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">2 merged</a>
+        </div>
+        
+      </li>
+      
+    </ul>
+  </section>
+  
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 20 7.5v9L12 21 4 16.5v-9L12 3Z"/><path d="M12 8v8"/><path d="M8.5 10.5 12 12.5l3.5-2"/></svg>
+  
+</span>
+
+        <div>
+          <h3>Kubernetes autoscaling</h3>
+          <p>KEDA scalers, docs, Helm charts, and related Kubernetes metrics APIs.</p>
+        </div>
+      </div>
+      <p class="oss-counts">62 merged · 1 open</p>
+    </div>
+
+    <ul class="repo-list">
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;keda" rel="noopener noreferrer">kedacore&#x2F;keda</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;keda&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">44 merged · 1 open</a>
+        </div>
+        
+        <ul class="pr-list">
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;keda&#x2F;pull&#x2F;8426" rel="noopener noreferrer">General: Fix fallback when scalingModifiers target is fractional</a>
+            </li>
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+        </ul>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;keda-docs" rel="noopener noreferrer">kedacore&#x2F;keda-docs</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;keda-docs&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">12 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;charts" rel="noopener noreferrer">kedacore&#x2F;charts</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;charts&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">2 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;governance" rel="noopener noreferrer">kedacore&#x2F;governance</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;kedacore&#x2F;governance&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">2 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;kubernetes-sigs&#x2F;custom-metrics-apiserver" rel="noopener noreferrer">kubernetes-sigs&#x2F;custom-metrics-apiserver</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;kubernetes-sigs&#x2F;custom-metrics-apiserver&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;dysnix&#x2F;predictkube-libs" rel="noopener noreferrer">dysnix&#x2F;predictkube-libs</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;dysnix&#x2F;predictkube-libs&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+    </ul>
+  </section>
+  
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 20h16L12 3Z"/><path d="M8 14h8"/><path d="M6.5 17h11"/></svg>
+  
+</span>
+
+        <div>
+          <h3>Apache Iceberg and lakehouse</h3>
+          <p>Table format, catalogs, query engines, and lakehouse integrations.</p>
+        </div>
+      </div>
+      <p class="oss-counts">44 merged · 2 open</p>
+    </div>
+
+    <ul class="repo-list">
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;iceberg-go" rel="noopener noreferrer">apache&#x2F;iceberg-go</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;iceberg-go&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">32 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;terraform-provider-iceberg" rel="noopener noreferrer">apache&#x2F;terraform-provider-iceberg</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;terraform-provider-iceberg&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">7 merged · 2 open</a>
+        </div>
+        
+        <ul class="pr-list">
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;terraform-provider-iceberg&#x2F;pull&#x2F;158" rel="noopener noreferrer">fix(schema): Prevent moving a field ID between parent structs</a>
+            </li>
+            
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;terraform-provider-iceberg&#x2F;pull&#x2F;140" rel="noopener noreferrer">Preserve identifier field ids</a>
+            </li>
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+        </ul>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;iceberg" rel="noopener noreferrer">apache&#x2F;iceberg</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;iceberg&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;lakekeeper&#x2F;lakekeeper" rel="noopener noreferrer">lakekeeper&#x2F;lakekeeper</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;lakekeeper&#x2F;lakekeeper&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">2 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;datafusion" rel="noopener noreferrer">apache&#x2F;datafusion</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;datafusion&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;open-metadata&#x2F;openmetadata-helm-charts" rel="noopener noreferrer">open-metadata&#x2F;openmetadata-helm-charts</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;open-metadata&#x2F;openmetadata-helm-charts&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+    </ul>
+  </section>
+  
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8c2.5 0 2.5 3 5 3s2.5-3 5-3 2.5 3 5 3"/><path d="M4 13c2.5 0 2.5 3 5 3s2.5-3 5-3 2.5 3 5 3"/></svg>
+  
+</span>
+
+        <div>
+          <h3>Streaming data</h3>
+          <p>Kafka, Flink, Pinot, and related streaming infrastructure.</p>
+        </div>
+      </div>
+      <p class="oss-counts">8 merged · 0 open</p>
+    </div>
+
+    <ul class="repo-list">
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;confluentinc&#x2F;kafka-connect-storage-cloud" rel="noopener noreferrer">confluentinc&#x2F;kafka-connect-storage-cloud</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;confluentinc&#x2F;kafka-connect-storage-cloud&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;Mongey&#x2F;terraform-provider-kafka" rel="noopener noreferrer">Mongey&#x2F;terraform-provider-kafka</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;Mongey&#x2F;terraform-provider-kafka&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;pinot" rel="noopener noreferrer">apache&#x2F;pinot</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;pinot&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">3 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;pinot-contrib&#x2F;pinot-docs" rel="noopener noreferrer">pinot-contrib&#x2F;pinot-docs</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;pinot-contrib&#x2F;pinot-docs&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">2 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;flink-kubernetes-operator" rel="noopener noreferrer">apache&#x2F;flink-kubernetes-operator</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;flink-kubernetes-operator&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+    </ul>
+  </section>
+  
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1.2"/><rect x="13" y="4" width="7" height="7" rx="1.2"/><rect x="4" y="13" width="7" height="7" rx="1.2"/><rect x="13" y="13" width="7" height="7" rx="1.2"/></svg>
+  
+</span>
+
+        <div>
+          <h3>HashiCorp and infrastructure</h3>
+          <p>Nomad, Consul, and Terraform providers used to run platforms.</p>
+        </div>
+      </div>
+      <p class="oss-counts">25 merged · 0 open</p>
+    </div>
+
+    <ul class="repo-list">
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;hashicorp&#x2F;nomad" rel="noopener noreferrer">hashicorp&#x2F;nomad</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;hashicorp&#x2F;nomad&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">16 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;hashicorp&#x2F;consul" rel="noopener noreferrer">hashicorp&#x2F;consul</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;hashicorp&#x2F;consul&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">8 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;civo&#x2F;terraform-provider-civo" rel="noopener noreferrer">civo&#x2F;terraform-provider-civo</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;civo&#x2F;terraform-provider-civo&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+    </ul>
+  </section>
+  
+  <section class="oss-group">
+    <div class="oss-group-head">
+      <div class="oss-title">
+        
+<span class="icon" aria-hidden="true">
+  
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 5 6v6c0 4.2 2.8 7.2 7 8.5 4.2-1.3 7-4.3 7-8.5V6l-7-3Z"/></svg>
+  
+</span>
+
+        <div>
+          <h3>Platform, security, and GitOps</h3>
+          <p>Cluster operations, policy, secrets, and delivery tooling.</p>
+        </div>
+      </div>
+      <p class="oss-counts">6 merged · 1 open</p>
+    </div>
+
+    <ul class="repo-list">
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;argoproj&#x2F;argo-cd" rel="noopener noreferrer">argoproj&#x2F;argo-cd</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;argoproj&#x2F;argo-cd&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">2 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;open-policy-agent&#x2F;gatekeeper" rel="noopener noreferrer">open-policy-agent&#x2F;gatekeeper</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;open-policy-agent&#x2F;gatekeeper&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">0 merged · 1 open</a>
+        </div>
+        
+        <ul class="pr-list">
+          
+            
+            <li>
+              <span class="badge badge-open">open</span>
+              <a href="https:&#x2F;&#x2F;github.com&#x2F;open-policy-agent&#x2F;gatekeeper&#x2F;pull&#x2F;4910" rel="noopener noreferrer">fix(chart): Add podSecurityContext to helm hook chart</a>
+            </li>
+            
+          
+        </ul>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;CrowdStrike&#x2F;falcon-helm" rel="noopener noreferrer">CrowdStrike&#x2F;falcon-helm</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;CrowdStrike&#x2F;falcon-helm&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;jopenlibs&#x2F;vault-java-driver" rel="noopener noreferrer">jopenlibs&#x2F;vault-java-driver</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;jopenlibs&#x2F;vault-java-driver&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">2 merged</a>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="repo-row">
+          <a href="https:&#x2F;&#x2F;github.com&#x2F;lensesio&#x2F;secret-provider" rel="noopener noreferrer">lensesio&#x2F;secret-provider</a>
+          <a class="repo-counts" href="https:&#x2F;&#x2F;github.com&#x2F;lensesio&#x2F;secret-provider&#x2F;pulls?q=is%3Apr+author%3Adttung2905" rel="noopener noreferrer">1 merged</a>
+        </div>
+        
+      </li>
+      
+    </ul>
+  </section>
+  
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© Thanh Tung Dao</p>
+      <p>Open source contributions and curated repo stars refresh daily from GitHub.</p>
+    </div>
+  </footer>
+</body>
+</html>

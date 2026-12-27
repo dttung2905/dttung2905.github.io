@@ -1,140 +1,130 @@
-# The base URL of the site.
 base_url = "https://dttung2905.github.io"
-
-# To avoid problems with some variables due to multilingual support,
-# you will find repeated variables in the language section,
-# it is recommended that you keep those of your language and the general
-# ones with the same data.
-#default_language = "en"
-theme = "ataraxia"
-
-# To find a detailed description of the following configuration variables
-# you can go to https://www.getzola.org/documentation/getting-started/configuration/
-
-output_dir = "public"
-
-build_search_index = true
-generate_feed = true
-feed_filename = "atom.xml"
-# feed_limit = 20
+title = "Thanh Tung Dao"
+description = "Data engineer and open source contributor working on streaming systems, Kubernetes, and lakehouse infrastructure."
 
 compile_sass = false
-
 minify_html = false
-hard_link_static = false
-
-# ignored_content = []
-
-
-[extra]
-    author = "Thanh Tung Dao"
-
-    # Use a square image (same height as width)
-    avatar = "images/avatar.png"
-
-    # To use a favicon convert your image to https://realfavicongenerator.net/,
-    # then download and copy the package to static/images/favicon
-    favicon = true
-    locale = "en_US"
-
-    # Ataraxia uses Bootstrap icons,
-    # you can go to https://icons.getbootstrap.com/ to find the full list
-    [extra.menus]
-        nav = [
-        ]
-    
-    [extra.social]
-        author_link = "https://github.com/dttung2905"
-        links = [
-            { name = "GitHub", url = "https://github.com/dttung2905", icon = "bi-github" },
-            { name = "LinkedIn", url = "https://www.linkedin.com/", icon = "bi-linkedin" },
-            { name = "Medium", url = "https://www.medium.com/dttung2905", icon = "bi-medium" },
-            { name = "Kaggle", url = "https://www.kaggle.com/dttung2905", icon = "kaggle" },
-        ]
-
-    [extra.seo]
-        google_analytics = ""
-        google_search_console = ""
-    
-    [extra.comments]
-        disqus = "user"
-
-    [extra.copyright]
-        name = "CC BY 4.0"
-        url = "https://creativecommons.org/licenses/by/4.0/"
-
-
-[languages]
-    [languages.en]
-        title = "Thanh Tung Dao"
-        description = """\
-        Hi, my name is Tung. I'm a platform engineer and opensource contributor based in the United Kingdom.\
-        My experience and interest are in streaming data system (Kafka, Flink, Spark) and \
-        infrastructure (Kubernetes, AWS, KEDA, GitOps)
-        """
-        generate_feed = true
-        feed_filename = "atom.xml"
-        taxonomies = [
-            { name = "tags", feed = true, paginate_by = 5  },
-            { name = "categories", feed = true, paginate_by = 5 }
-        ]
-    [languages.en.translations]
-        post = "Post"
-        category = "Category"
-        tag = "Tag"
-        search = "Search"
-
-        404_message = "Page not found"
-
-        by = "By"
-        posted = "Posted"
-        updated = "Updated"
-        categories = "Categories"
-        tags = "Tags"
-        share = "Share"
-        
-        next = "Next"
-        previous = "Previous"
-
-        short_copyright = "Some rights reserved."
-        full_copyright = """\
-            Except where otherwise noted, the blog posts on this site are \
-            licensed under the Creative Commons Attribution 4.0 International \
-            (CC BY 4.0) License by the author.\
-            """
+build_search_index = false
+generate_feeds = false
+default_language = "en"
 
 [markdown]
-    highlight_code = true
-    # extra_syntaxes_and_themes = []
-    highlight_theme = "gruvbox-dark"
+render_emoji = true
+external_links_target_blank = true
+external_links_no_follow = true
+external_links_no_referrer = true
 
-    render_emoji = true
+[extra]
+author = "Thanh Tung Dao"
+role = "Data Engineer, Data DevEx & Infrastructure"
+location = "London, United Kingdom"
+avatar = "images/avatar.png"
+bio = "I build and operate data platforms, and I spend a lot of time in open source around Kafka, Kubernetes autoscaling, Apache Iceberg, and GPU scheduling. I am a KEDA repository reviewer and I enjoy turning production lessons into talks, writing, and upstream patches."
 
+[[extra.social]]
+name = "GitHub"
+url = "https://github.com/dttung2905"
 
-    external_links_target_blank = true
-    external_links_no_follow = true
-    external_links_no_referrer = true
+[[extra.social]]
+name = "LinkedIn"
+url = "https://www.linkedin.com/in/dttung2905"
 
-    smart_punctuation = false
+[[extra.social]]
+name = "Kaggle"
+url = "https://www.kaggle.com/dttung2905"
 
+[[extra.talks]]
+title = "Gophers on Iceberg table maintenance and heading towards v3 specs"
+event = "Apache Iceberg Europe Community Meetup"
+date = "22 Oct 2025"
+sort_date = "2025-10-22"
+location = "London, United Kingdom"
+affiliation = "KEDA reviewer / iceberg-go contributor"
+url = "https://luma.com/ahjyw6it"
+summary = "Table maintenance in iceberg-go, including compaction, snapshot expiration, and time travel, plus the work of adopting the Iceberg v3 specification."
 
-[search]
-    include_title = true
-    include_description = false
-    include_path = false
-    include_content = true
-    # truncate_content_length = 100
+[[extra.talks]]
+title = "Gophers at the tip of the Iceberg"
+event = "Data Night London, hosted by Cloudflare & RisingWave"
+date = "25 Jun 2025"
+sort_date = "2025-06-25"
+location = "Cloudflare, London"
+affiliation = "Senior Software Engineer, SumUp"
+url = "https://luma.com/jbw4a35m"
+summary = "A lighting talk on building and using Apache Iceberg from Go, and what that looks like for engineers working close to the table format."
 
+[[extra.talks]]
+title = "KIP 392: Allow Consumer to fetch from closest replica"
+event = "Apache Kafka Meetup Singapore"
+date = "24 Apr 2023"
+sort_date = "2023-04-24"
+location = "Grab HQ, Singapore"
+affiliation = "Senior Software Engineer, Grab"
+url = "https://www.meetup.com/singapore-kafka-meetup/events/292721997/"
+summary = "How fetching from the closest follower replica can cut cross-AZ traffic costs in multi-AZ Kafka clusters, and the tradeoffs of enabling KIP-392 on existing workloads."
 
-[link_checker]
-    # skip_prefixes = []
-    # skip_anchor_prefixes = []
+[[extra.posts]]
+title = "Setting Up Cilium Clustermesh with Helm: tips and gotcha’s moments"
+venue = "Medium"
+date = "19 Nov 2023"
+sort_date = "2023-11-19"
+url = "https://dttung2905.medium.com/setting-up-cilium-clustermesh-with-helm-tips-and-gotchas-moments-e6b35c3d54a9"
+summary = "Notes from setting up Cilium Clustermesh with Helm and GitOps, including firewall rules, DNS, TLS SANs, and cluster IDs."
 
-    internal_level = "error"
-    external_level = "error"
+[[extra.posts]]
+title = "Zero trust with Kafka"
+venue = "Grab Engineering"
+date = "7 Dec 2022"
+sort_date = "2022-12-07"
+url = "https://engineering.grab.com/zero-trust-with-kafka"
+summary = "How Grab moved Kafka from network-based access control to mTLS, short-lived Vault certificates, and OPA policy-based authorization on Kubernetes."
 
+[[extra.posts]]
+title = "Kafka Internals: KIP-651 Using PEM certificate for SSL listener"
+venue = "Medium"
+date = "5 Nov 2022"
+sort_date = "2022-11-05"
+url = "https://dttung2905.medium.com/kafka-internals-kip-651-using-pem-certificate-for-ssl-listener-679b56cc9c59"
+summary = "How to configure Kafka SSL listeners with PEM certificates after KIP-651, filling the gaps in the official docs."
 
-[slugify]
-    paths = "on"
-    taxonomies = "on"
-    anchors = "on"
+[[extra.posts]]
+title = "Managing Kubernetes Cluster At Scale: Cluster Overprovisioning"
+venue = "Medium"
+date = "9 Jul 2022"
+sort_date = "2022-07-09"
+url = "https://dttung2905.medium.com/managing-kubernetes-cluster-at-scale-cluster-overprovisioning-b62e5afdc54b"
+summary = "Using pause pods, priority, and cluster-proportional autoscaling so workloads do not wait minutes for Cluster Autoscaler to add nodes."
+
+[[extra.posts]]
+title = "Debezium, Kafka and Transactional Outbox — The challenges"
+venue = "Medium"
+date = "24 Apr 2022"
+sort_date = "2022-04-24"
+url = "https://dttung2905.medium.com/debezium-kafka-and-transactional-outbox-the-challenges-bc955c1a2ad8"
+summary = "Production lessons from running Debezium connectors, including outbox offsets, database cutovers, and large DML bursts."
+
+[[extra.posts]]
+title = "How Kafka Connect helps move data seamlessly"
+venue = "Grab Engineering"
+date = "6 Apr 2022"
+sort_date = "2022-04-06"
+url = "https://engineering.grab.com/kafka-connect"
+summary = "Using Kafka Connect, Debezium, and MirrorMaker 2 to move data in and out of Kafka for CDC, disaster recovery, and cross-cloud ingestion."
+
+[[extra.posts]]
+title = "Kafka Internals: client dns lookup"
+venue = "Medium"
+date = "14 Aug 2021"
+sort_date = "2021-08-14"
+url = "https://dttung2905.medium.com/kafka-internals-client-dns-lookup-c993955810e3"
+summary = "Why Kafka client DNS lookup behavior matters in cloud environments, and how use_all_dns_ips reduces connection failures."
+
+[[extra.projects]]
+name = "kafka-in-production"
+url = "https://github.com/dttung2905/kafka-in-production"
+summary = "Tech blogs and talks by companies that run Apache Kafka in production."
+
+[[extra.projects]]
+name = "flink-at-scale"
+url = "https://github.com/dttung2905/flink-at-scale"
+summary = "Tech blogs and talks by companies that run Apache Flink in production."
