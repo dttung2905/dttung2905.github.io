@@ -115,12 +115,12 @@
       <p class="oss-counts">{{ group.merged }} merged · {{ group.open }} open</p>
     </div>
 
-    <div class="repo-grid">
+    <ul class="repo-list">
       {% for repo in group.repos %}
-      <article class="repo-card">
-        <div class="repo-card-head">
+      <li>
+        <div class="repo-row">
           <a href="{{ repo.url }}" rel="noopener noreferrer">{{ repo.name }}</a>
-          <span>{{ repo.merged }} merged{% if repo.open > 0 %} · {{ repo.open }} open{% endif %}</span>
+          <a class="repo-counts" href="{{ repo.prs_url }}" rel="noopener noreferrer">{{ repo.merged }} merged{% if repo.open > 0 %} · {{ repo.open }} open{% endif %}</a>
         </div>
         {% if repo.open > 0 %}
         <ul class="pr-list">
@@ -134,10 +134,9 @@
           {% endfor %}
         </ul>
         {% endif %}
-        <a class="repo-more" href="{{ repo.prs_url }}" rel="noopener noreferrer">View pull requests</a>
-      </article>
+      </li>
       {% endfor %}
-    </div>
+    </ul>
   </section>
   {% endfor %}
 </section>

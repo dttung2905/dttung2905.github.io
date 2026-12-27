@@ -313,6 +313,51 @@ svg {
   background: var(--open-soft);
 }
 
+.repo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.repo-list > li {
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.repo-list > li:first-child {
+  padding-top: 0.15rem;
+  border-top: 0;
+}
+
+.repo-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.repo-row > a:first-child {
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.repo-counts {
+  color: var(--muted);
+  font-size: 0.92rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.repo-list .pr-list {
+  margin-top: 0.35rem;
+}
+
+.repo-list .pr-list li {
+  padding: 0.28rem 0;
+  border-top: 0;
+}
+
 .repo-more {
   display: inline-block;
   margin-top: 0.7rem;
@@ -330,6 +375,7 @@ svg {
   .footer-inner,
   .oss-group-head,
   .repo-card-head,
+  .repo-row,
   .card {
     display: flex;
     flex-direction: column;
