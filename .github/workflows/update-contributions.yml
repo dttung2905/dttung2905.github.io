@@ -19,11 +19,32 @@ jobs:
         run: python3 scripts/update_contributions.py
 
       - name: Commit if changed
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/contributions.json
-          git diff --cached --quiet || (
-            git commit -m "chore: update PR contribution list and curated repo stars" &&
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: update PR contribution list and curated repo stars"
             git push
-          )
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install Zola
+        if: steps.commit.outputs.changed == 'true'
+        uses: taiki-e/install-action@v2
+        with:
+          tool: zola@0.22.1
+
+      - name: Build site
+        if: steps.commit.outputs.changed == 'true'
+        run: zola build
+
+      - name: Deploy to GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
