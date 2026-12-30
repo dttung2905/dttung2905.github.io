@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "username": "dttung2905",
   "totals": {
     "merged": 185,
@@ -11,7 +11,7 @@
       "name": "kafka-in-production",
       "repo": "dttung2905/kafka-in-production",
       "url": "https://github.com/dttung2905/kafka-in-production",
-      "stars": 991,
+      "stars": 992,
       "summary": "Tech blogs and talks by companies that run Apache Kafka in production."
     },
     {
