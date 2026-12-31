@@ -3,8 +3,8 @@
   "username": "dttung2905",
   "totals": {
     "merged": 186,
-    "open": 9,
-    "repos": 29
+    "open": 10,
+    "repos": 30
   },
   "projects": [
     {
@@ -28,7 +28,7 @@
       "icon": "gpu",
       "summary": "KAI Scheduler, GPU isolation, and NVIDIA Kubernetes operators.",
       "merged": 41,
-      "open": 4,
+      "open": 5,
       "repos": [
         {
           "name": "kai-scheduler/KAI-Scheduler",
@@ -288,6 +288,22 @@
               "number": 737,
               "state": "merged",
               "date": "2025-12-09"
+            }
+          ]
+        },
+        {
+          "name": "kai-scheduler/api",
+          "url": "https://github.com/kai-scheduler/api",
+          "prs_url": "https://github.com/kai-scheduler/api/pulls?q=is%3Apr+author%3Adttung2905",
+          "merged": 0,
+          "open": 1,
+          "prs": [
+            {
+              "title": "feat(api): Add kai/v1 ConditionReason reconcile_failed",
+              "url": "https://github.com/kai-scheduler/api/pull/60",
+              "number": 60,
+              "state": "open",
+              "date": "2026-12-30"
             }
           ]
         },

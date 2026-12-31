@@ -27,6 +27,7 @@ GROUPS = [
         "summary": "KAI Scheduler, GPU isolation, and NVIDIA Kubernetes operators.",
         "repos": [
             "kai-scheduler/KAI-Scheduler",
+            "kai-scheduler/api",
             "Project-HAMi/KAI-resource-isolator",
             "NVIDIA/gpu-operator",
             "datreeio/CRDs-catalog",
