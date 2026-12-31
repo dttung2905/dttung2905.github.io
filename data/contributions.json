@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "username": "dttung2905",
   "totals": {
-    "merged": 185,
-    "open": 10,
+    "merged": 186,
+    "open": 9,
     "repos": 29
   },
   "projects": [
@@ -27,15 +27,15 @@
       "name": "AI scheduling and GPUs",
       "icon": "gpu",
       "summary": "KAI Scheduler, GPU isolation, and NVIDIA Kubernetes operators.",
-      "merged": 40,
-      "open": 5,
+      "merged": 41,
+      "open": 4,
       "repos": [
         {
           "name": "kai-scheduler/KAI-Scheduler",
           "url": "https://github.com/kai-scheduler/KAI-Scheduler",
           "prs_url": "https://github.com/kai-scheduler/KAI-Scheduler/pulls?q=is%3Apr+author%3Adttung2905",
-          "merged": 31,
-          "open": 5,
+          "merged": 32,
+          "open": 4,
           "prs": [
             {
               "title": "Fix(operator): Scheduler shards with empty or duplicate `partitionLabelValue` no longer share a leader-election Lease",
@@ -52,14 +52,7 @@
               "date": "2026-12-23"
             },
             {
-              "title": "fix(operator): Fix custom webhook names get 403 on update/delete",
-              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2961",
-              "number": 2961,
-              "state": "open",
-              "date": "2026-12-11"
-            },
-            {
-              "title": "Fix(operator): failed reconcile still sets Ready=True and \"Reconciliation completed successfully\"",
+              "title": "fix(operator): failed reconcile still sets Ready=True and \"Reconciliation completed successfully\"",
               "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2857",
               "number": 2857,
               "state": "open",
@@ -78,6 +71,13 @@
               "number": 3094,
               "state": "merged",
               "date": "2026-12-20"
+            },
+            {
+              "title": "fix(operator): Fix custom webhook names get 403 on update/delete",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2961",
+              "number": 2961,
+              "state": "merged",
+              "date": "2026-12-11"
             },
             {
               "title": "fix(scheduler): Fix scheduler using service port not container targetPort",
@@ -398,7 +398,7 @@
           "open": 2,
           "prs": [
             {
-              "title": "Record ScaledObject scaler errors from the scaler result, not the pairing result",
+              "title": "Metrics: Record ScaledObject scaler errors from the scaler result, not the pairing result",
               "url": "https://github.com/kedacore/keda/pull/8564",
               "number": 8564,
               "state": "open",
