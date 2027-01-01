@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "username": "dttung2905",
   "totals": {
-    "merged": 186,
+    "merged": 187,
     "open": 10,
     "repos": 30
   },
@@ -27,15 +27,15 @@
       "name": "AI scheduling and GPUs",
       "icon": "gpu",
       "summary": "KAI Scheduler, GPU isolation, and NVIDIA Kubernetes operators.",
-      "merged": 41,
-      "open": 5,
+      "merged": 42,
+      "open": 4,
       "repos": [
         {
           "name": "kai-scheduler/KAI-Scheduler",
           "url": "https://github.com/kai-scheduler/KAI-Scheduler",
           "prs_url": "https://github.com/kai-scheduler/KAI-Scheduler/pulls?q=is%3Apr+author%3Adttung2905",
-          "merged": 32,
-          "open": 4,
+          "merged": 33,
+          "open": 3,
           "prs": [
             {
               "title": "Fix(operator): Scheduler shards with empty or duplicate `partitionLabelValue` no longer share a leader-election Lease",
@@ -50,13 +50,6 @@
               "number": 3119,
               "state": "open",
               "date": "2026-12-23"
-            },
-            {
-              "title": "fix(operator): failed reconcile still sets Ready=True and \"Reconciliation completed successfully\"",
-              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2857",
-              "number": 2857,
-              "state": "open",
-              "date": "2026-12-01"
             },
             {
               "title": "fix(scheduler): don't preempt victims on nodes the preemptor never uses",
@@ -78,6 +71,13 @@
               "number": 2961,
               "state": "merged",
               "date": "2026-12-11"
+            },
+            {
+              "title": "fix(operator): failed reconcile still sets Ready=True and \"Reconciliation completed successfully\"",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2857",
+              "number": 2857,
+              "state": "merged",
+              "date": "2026-12-01"
             },
             {
               "title": "fix(scheduler): Fix scheduler using service port not container targetPort",
@@ -404,15 +404,22 @@
       "icon": "k8s",
       "summary": "KEDA scalers, docs, Helm charts, and related Kubernetes metrics APIs.",
       "merged": 62,
-      "open": 2,
+      "open": 3,
       "repos": [
         {
           "name": "kedacore/keda",
           "url": "https://github.com/kedacore/keda",
           "prs_url": "https://github.com/kedacore/keda/pulls?q=is%3Apr+author%3Adttung2905",
           "merged": 44,
-          "open": 2,
+          "open": 3,
           "prs": [
+            {
+              "title": "Fix(openstack):  wrong error returned for openstack metric scaler when reading metric response body fails",
+              "url": "https://github.com/kedacore/keda/pull/8585",
+              "number": 8585,
+              "state": "open",
+              "date": "2026-12-31"
+            },
             {
               "title": "Metrics: Record ScaledObject scaler errors from the scaler result, not the pairing result",
               "url": "https://github.com/kedacore/keda/pull/8564",
