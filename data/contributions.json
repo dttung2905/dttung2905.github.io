@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "username": "dttung2905",
   "totals": {
     "merged": 187,
-    "open": 10,
+    "open": 11,
     "repos": 30
   },
   "projects": [
@@ -28,15 +28,22 @@
       "icon": "gpu",
       "summary": "KAI Scheduler, GPU isolation, and NVIDIA Kubernetes operators.",
       "merged": 42,
-      "open": 4,
+      "open": 5,
       "repos": [
         {
           "name": "kai-scheduler/KAI-Scheduler",
           "url": "https://github.com/kai-scheduler/KAI-Scheduler",
           "prs_url": "https://github.com/kai-scheduler/KAI-Scheduler/pulls?q=is%3Apr+author%3Adttung2905",
           "merged": 33,
-          "open": 3,
+          "open": 4,
           "prs": [
+            {
+              "title": "fix(operator): reissue webhook TLS secrets when the cert is expired, mismatched, or incomplete",
+              "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3251",
+              "number": 3251,
+              "state": "open",
+              "date": "2027-01-01"
+            },
             {
               "title": "Fix(operator): Scheduler shards with empty or duplicate `partitionLabelValue` no longer share a leader-election Lease",
               "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/3155",
